@@ -41,7 +41,7 @@ Vous recevez une notification quand c'est prêt. Vous gardez les idées qui vous
 
 ## Combien ça coûte
 
-- **L'abonnement Claude** : le premier abonnement payant, 20 dollars par mois au moment de la vidéo. Vérifiez le tarif en vigueur sur le site d'Anthropic.
+- **L'abonnement Claude** : le premier abonnement payant suffit. Son tarif en vigueur est sur le site d'Anthropic.
 - **Pas de serveur, pas de développement** : la tâche tourne sur votre ordinateur, dans votre navigateur.
 - **Votre temps** : le premier réglage de la consigne, en dialogue. Ensuite, la lecture du document chaque lundi.
 
